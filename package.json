@@ -1,0 +1,24 @@
+{
+  "name": "flowbit",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+ "scripts": {
+    "build": "tsc",
+    "demo": "node dist/demo-runner.js",
+    "dev": "tsc && node dist/demo-runner.js"
+  },
+  "dependencies": {
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "@types/sqlite3": "^3.1.11",
+    "typescript": "^5.9.3"
+  }
+}

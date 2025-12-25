@@ -1,0 +1,172 @@
+[
+  {
+    "id": "INV-A-001",
+    "vendor": "Supplier GmbH",
+    "extracted": {
+      "invoiceNumber": "INV-2024-001",
+      "invoiceDate": "12.01.2024",
+      "serviceDate": null,
+      "currency": "EUR",
+      "netTotal": 2500,
+      "taxRate": 0.19,
+      "taxTotal": 475,
+      "grossTotal": 2975,
+      "lineItems": [
+        {
+          "sku": "WIDGET-001",
+          "qty": 100,
+          "unitPrice": 25
+        }
+      ]
+    },
+    "rawText": "Rechnungsnr: INV-2024-001\nLeistungsdatum: 01.01.2024",
+    "pos": []
+  },
+  {
+    "id": "INV-A-002",
+    "vendor": "Supplier GmbH",
+    "extracted": {
+      "invoiceNumber": "INV-2024-002",
+      "invoiceDate": "13.01.2024",
+      "serviceDate": null,
+      "currency": "EUR",
+      "netTotal": 2500,
+      "taxRate": 0.19,
+      "taxTotal": 475,
+      "grossTotal": 2975,
+      "lineItems": [
+        {
+          "sku": "WIDGET-001",
+          "qty": 100,
+          "unitPrice": 25
+        }
+      ]
+    },
+    "rawText": "Rechnungsnr: INV-2024-002\nLeistungsdatum: 02.01.2024",
+    "pos": []
+  },
+  {
+    "id": "INV-A-003",
+    "vendor": "Supplier GmbH",
+    "extracted": {
+      "invoiceNumber": "INV-2024-003",
+      "invoiceDate": "14.01.2024",
+      "serviceDate": null,
+      "currency": "EUR",
+      "netTotal": 2500,
+      "taxRate": 0.19,
+      "taxTotal": 475,
+      "grossTotal": 2975,
+      "lineItems": [
+        {
+          "sku": "WIDGET-001",
+          "qty": 100,
+          "unitPrice": 25
+        }
+      ]
+    },
+    "rawText": "Rechnungsnr: INV-2024-003\nLeistungsdatum: 03.01.2024",
+    "pos": [
+      {
+        "id": "PO-A-051",
+        "items": [
+          {
+            "sku": "WIDGET-001"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "INV-B-001",
+    "vendor": "Parts AG",
+    "extracted": {
+      "invoiceNumber": "INV-B-001",
+      "invoiceDate": "15.01.2024",
+      "serviceDate": null,
+      "currency": "",
+      "netTotal": 1000,
+      "taxRate": 0.19,
+      "taxTotal": 0,
+      "grossTotal": 1190,
+      "lineItems": [
+        {
+          "sku": "PART-XYZ",
+          "qty": 10,
+          "unitPrice": 100
+        }
+      ]
+    },
+    "rawText": "Rechnung: INV-B-001\nPrices incl. VAT",
+    "pos": []
+  },
+  {
+    "id": "INV-C-001",
+    "vendor": "Freight & Co",
+    "extracted": {
+      "invoiceNumber": "INV-C-001",
+      "invoiceDate": "20.01.2024",
+      "serviceDate": null,
+      "currency": "EUR",
+      "netTotal": 500,
+      "taxRate": 0.19,
+      "taxTotal": 95,
+      "grossTotal": 595,
+      "lineItems": [
+        {
+          "sku": "UNKNOWN",
+          "qty": 1,
+          "unitPrice": 500
+        }
+      ]
+    },
+    "rawText": "Rechnung: INV-C-001\nSeefracht/Shipping\nSkonto 2%",
+    "pos": []
+  },
+  {
+    "id": "INV-A-004",
+    "vendor": "Supplier GmbH",
+    "extracted": {
+      "invoiceNumber": "INV-2024-001",
+      "invoiceDate": "12.01.2024",
+      "serviceDate": null,
+      "currency": "EUR",
+      "netTotal": 2500,
+      "taxRate": 0.19,
+      "taxTotal": 475,
+      "grossTotal": 2975,
+      "lineItems": [
+        {
+          "sku": "WIDGET-001",
+          "qty": 100,
+          "unitPrice": 25
+        }
+      ]
+    },
+    "rawText": "Rechnungsnr: INV-2024-001\nLeistungsdatum: 01.01.2024",
+    "pos": []
+  },
+  {
+    "id": "INV-B-004",
+    "vendor": "Parts AG",
+    "extracted": {
+      "invoiceNumber": "INV-B-001",
+      "invoiceDate": "15.01.2024",
+      "serviceDate": null,
+      "currency": "",
+      "netTotal": 1000,
+      "taxRate": 0.19,
+      "taxTotal": 0,
+      "grossTotal": 1190,
+      "lineItems": [
+        {
+          "sku": "PART-XYZ",
+          "qty": 10,
+          "unitPrice": 100
+        }
+      ]
+    },
+    "rawText": "Rechnung: INV-B-001\nPrices incl. VAT",
+    "pos": []
+  }
+]
